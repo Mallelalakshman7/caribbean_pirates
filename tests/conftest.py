@@ -1,3 +1,4 @@
+
 """Shared PyTest fixtures for the CampusPay test suite.
 
 Author / Owner: Student B (Cycle 2 Lead)
@@ -36,8 +37,8 @@ def funded_repo(empty_repo):
     3. yield the funded repository to the test.
     """
     # Once Wallet and add_wallet are implemented, uncomment and complete:
-    # alice = Wallet(student_id="alice.epita", balance_cents=5000, profile="boursier")
-    # bob = Wallet(student_id="bob.epita", balance_cents=2000, profile="standard")
-    # empty_repo.add_wallet(alice)
-    # empty_repo.add_wallet(bob)
+    alice = Wallet(student_id="alice.epita", balance_cents=5000, profile="boursier")
+    bob = Wallet(student_id="bob.epita", balance_cents=2000, profile="standard")
+    empty_repo.add_wallet(alice)
+    empty_repo.add_wallet(bob)
     yield empty_repo
